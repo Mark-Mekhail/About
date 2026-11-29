@@ -2,7 +2,6 @@ import globals from "globals";
 import pluginJs from "@eslint/js";
 import pluginReact from "eslint-plugin-react";
 import pluginJest from "eslint-plugin-jest";
-import pluginCypress from "eslint-plugin-cypress/flat";
 
 /** @type {import('eslint').Linter.Config[]} */
 export default [
@@ -11,7 +10,6 @@ export default [
   },
   {
     plugins: {
-      cypress: pluginCypress,
       jest: pluginJest,
       js: pluginJs,
       react: pluginReact,
@@ -25,7 +23,6 @@ export default [
         },
       },
       globals: {
-        ...pluginCypress.configs.recommended.languageOptions.globals,
         ...globals.browser,
         ...globals.jest,
       }
@@ -40,14 +37,13 @@ export default [
   },
   {
     rules: {
-      ...pluginCypress.configs.recommended.rules,
       ...pluginJest.configs.recommended.rules,
       ...pluginJs.configs.recommended.rules,
       ...pluginReact.configs.flat.recommended.rules,
       "jest/expect-expect": [
         "warn",
         {
-          assertFunctionNames: ["expect", "cy.get"]
+          assertFunctionNames: ["expect"]
         }
       ]
     }

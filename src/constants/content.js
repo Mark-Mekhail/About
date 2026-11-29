@@ -96,59 +96,59 @@ const abouts = [
 // Experience section content
 const experiences = [
   {
-    role: "Software Engineer",
+    role: "Software Engineer Intern",
     company: "Shopify",
     description:
-      "On the Talent Systems development team at Shopify, I contributed to the implementation of Shopify's custom-made tools for hiring, performance management, and compensation.",
+      "Built internal tools for hiring, performance management, and compensation on the Talent Systems team.",
     logo: { src: shopifyLogo, alt: "Shopify Logo" },
   },
   {
-    role: "Software Engineer",
+    role: "Software Engineer Intern",
     company: "Amazon",
     description:
-      "As an SDE intern for Amazon's retail International Technology team, I was responsible for helping Amazon expand its global retail footprint and developing locally relevant experiences for customers in Latin America.",
+      "Worked on adapting Amazon’s retail experience for customers in Latin America.",
     logo: { src: amazonLogo, alt: "Amazon Logo" },
   },
   {
-    role: "Software Engineer",
+    role: "Software Engineer Intern",
     company: "Remitly",
     description:
-      "The Remittance Network Expansion (RNX) team at Remitly aims to build a competitive and locally relevant remittance delivery experience for customers. As an intern on this team, I worked on the Remitly mobile app's send flow and the backend services that support it.",
+      "Worked on the mobile money-transfer flow and the backend services that support it.",
     logo: { src: remitlyLogo, alt: "Remitly Logo" },
   },
   {
-    role: "Simulation Engineer",
+    role: "Simulation Engineer Intern",
     company: "Intel",
     description:
-      "The Virtual Platform teams at Intel Foundry Services (IFS) create software simulations of system-on-chip (SoC) designs. As a member of one of these teams, I contributed to developing these simulations and took on infrastructure-related tasks related to CI/CD and streamlining project creation.",
+      "Developed software simulations of system-on-chip designs and improved CI/CD and project setup.",
     logo: { src: intelLogo, alt: "Intel Logo" },
   },
   {
-    role: "Software Engineer",
+    role: "Software Engineer Intern",
     company: "SEL",
     description:
-      "Schweitzer Engineering Laboratories (SEL) specializes in creating digital products and systems that protect, control, and automate power systems around the world. In my role, I worked on test automation, CI/CD pipelines, Windows and Linux server setup, and VHDL testbenches for RTL components.",
+      "Built test automation, CI/CD pipelines, and VHDL testbenches for power systems products.",
     logo: { src: selLogo, alt: "SEL Logo" },
   },
   {
     role: "Teaching Assistant",
     company: "UBC",
     description:
-      "As a teaching assistant for CPEN 211 (Introduction to Computing Systems), I engaged with students by holding office hours, providing assistance and feedback on assignments, and answering online forum questions. CPEN 211 covers topics such as digital logic design, microcomputer organization, assembly language programming, and I/O programming.",
+      "Helped students learn digital logic and computer organization as a teaching assistant for CPEN 211.",
     logo: { src: ubcLogo, alt: "UBC Logo" },
   },
   {
-    role: "Backend Developer",
+    role: "Backend Developer Intern",
     company: "Safe Software",
     description:
-      'As a backend software developer co-op at Safe Software, I helped develop the backend of FME Server, a web app that automates data and application integration workflows. Safe Software (aka. "Safe") is a leading company that develops and sells FME, the data integration platform with the best support for spatial data.',
+      "Worked on the backend of FME Server, which automates data integration workflows.",
     logo: { src: safeLogo, alt: "Safe Software Logo" },
   },
   {
-    role: "Full-Stack Developer",
+    role: "Full-Stack Developer Intern",
     company: "Government of Canada",
     description:
-      "While working for the Canadian federal government, I developed frontend and backend microservices used for national security purposes. I also worked on integrating Grafana and Sentry into applications for monitoring and observability.",
+      "Developed frontend and backend microservices for defense applications.",
     logo: { src: canadaLogo, alt: "Government of Canada Logo" },
   },
 ];
@@ -264,7 +264,7 @@ const projects = [
       "A React application developed to create the website you are currently browsing",
     link: "https://github.com/Mark-Mekhail/About",
     image: { src: website, alt: "Website Image" },
-    tags: ["GitHub Actions (CI/CD)", "React", "HTML", "CSS", "Jest", "Cypress"],
+    tags: ["GitHub Actions (CI/CD)", "React", "HTML", "CSS", "Jest"],
   },
   {
     title: "Braille Translator",
