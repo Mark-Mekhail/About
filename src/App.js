@@ -114,39 +114,42 @@ export default function App() {
           aria-labelledby="experience-heading"
         >
           <h2 id="experience-heading">Experience</h2>
-          {experienceGroups.map(({ title, roles }) => (
-            <div className="experience-group" key={title}>
-              <h3
-                className="subheading"
-                id={`experience-${title.toLowerCase()}`}
-              >
-                {title}
-              </h3>
-              <ul
-                className="experience-list"
-                aria-labelledby={`experience-${title.toLowerCase()}`}
-              >
-                {roles.map(({ company, role, dates, description, logo }) => (
-                  <li className="experience-card" key={company}>
-                    <div className="experience-card-header">
-                      <div>
-                        <h4>{company}</h4>
-                        <p className="role-title">{role}</p>
+          <div className="experience-grid">
+            {experienceGroups.map(({ title, roles }) => (
+              <div className="experience-group" key={title}>
+                <h3
+                  className="subheading"
+                  id={`experience-${title.toLowerCase()}`}
+                >
+                  {title}
+                </h3>
+                <ul
+                  className="experience-list"
+                  role="list"
+                  aria-labelledby={`experience-${title.toLowerCase()}`}
+                >
+                  {roles.map(({ company, role, dates, description, logo }) => (
+                    <li className="experience-card" key={company}>
+                      <div className="experience-card-header">
+                        <div>
+                          <h4>{company}</h4>
+                          <p className="role-title">{role}</p>
+                        </div>
+                        <img
+                          src={logo.src}
+                          alt=""
+                          className="company-logo"
+                          loading="lazy"
+                        />
                       </div>
-                      <img
-                        src={logo.src}
-                        alt=""
-                        className="company-logo"
-                        loading="lazy"
-                      />
-                    </div>
-                    <p className="experience-description">{description}</p>
-                    <p className="role-dates">{dates}</p>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          ))}
+                      <p className="experience-description">{description}</p>
+                      <p className="role-dates">{dates}</p>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
         </section>
 
         <section
