@@ -98,13 +98,15 @@ const experiences = [
   {
     role: "Software Engineer Intern",
     company: "Shopify",
+    dates: "Sep–Dec 2025",
     description:
-      "Built internal tools for hiring, performance management, and compensation on the Talent Systems team.",
+      "Built a GitHub Actions check to catch database seeding errors on the Talent Systems team.",
     logo: { src: shopifyLogo, alt: "Shopify Logo" },
   },
   {
     role: "Software Engineer Intern",
     company: "Amazon",
+    dates: "May–Jul 2025",
     description:
       "Worked on adapting Amazon’s retail experience for customers in Latin America.",
     logo: { src: amazonLogo, alt: "Amazon Logo" },
@@ -112,6 +114,7 @@ const experiences = [
   {
     role: "Software Engineer Intern",
     company: "Remitly",
+    dates: "Jan–Apr 2025",
     description:
       "Worked on the mobile money-transfer flow and the backend services that support it.",
     logo: { src: remitlyLogo, alt: "Remitly Logo" },
@@ -119,13 +122,15 @@ const experiences = [
   {
     role: "Simulation Engineer Intern",
     company: "Intel",
+    dates: "May–Dec 2024",
     description:
-      "Developed software simulations of system-on-chip designs and improved CI/CD and project setup.",
+      "Built Linux-based chip simulations so teams could develop software before silicon was available.",
     logo: { src: intelLogo, alt: "Intel Logo" },
   },
   {
     role: "Software Engineer Intern",
     company: "SEL",
+    dates: "May–Aug 2023",
     description:
       "Built test automation, CI/CD pipelines, and VHDL testbenches for power systems products.",
     logo: { src: selLogo, alt: "SEL Logo" },
@@ -140,6 +145,7 @@ const experiences = [
   {
     role: "Backend Developer Intern",
     company: "Safe Software",
+    dates: "May–Aug 2022",
     description:
       "Worked on the backend of FME Server, which automates data integration workflows.",
     logo: { src: safeLogo, alt: "Safe Software Logo" },
@@ -147,6 +153,7 @@ const experiences = [
   {
     role: "Full-Stack Developer Intern",
     company: "Government of Canada",
+    dates: "Jan–Apr 2021",
     description:
       "Developed frontend and backend microservices for defense applications.",
     logo: { src: canadaLogo, alt: "Government of Canada Logo" },

@@ -18,6 +18,7 @@ const experienceGroups = [
       {
         company: "Databricks",
         role: "Software Engineer",
+        dates: "Jun 2026–Present",
         description: "Working on cloud compute infrastructure.",
         logo: { src: databricksLogo },
       },
@@ -125,19 +126,22 @@ export default function App() {
                 className="experience-list"
                 aria-labelledby={`experience-${title.toLowerCase()}`}
               >
-                {roles.map(({ company, role, description, logo }) => (
+                {roles.map(({ company, role, dates, description, logo }) => (
                   <li className="experience-card" key={company}>
-                    <div>
-                      <h4>{company}</h4>
-                      <p className="role-title">{role}</p>
+                    <div className="experience-card-header">
+                      <div>
+                        <h4>{company}</h4>
+                        <p className="role-title">{role}</p>
+                      </div>
+                      <img
+                        src={logo.src}
+                        alt=""
+                        className="company-logo"
+                        loading="lazy"
+                      />
                     </div>
-                    <img
-                      src={logo.src}
-                      alt=""
-                      className="company-logo"
-                      loading="lazy"
-                    />
-                    <p>{description}</p>
+                    <p className="experience-description">{description}</p>
+                    <p className="role-dates">{dates}</p>
                   </li>
                 ))}
               </ul>
