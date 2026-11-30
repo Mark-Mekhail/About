@@ -18,7 +18,7 @@ const experienceGroups = [
       {
         company: "Databricks",
         role: "Software Engineer",
-        description: "I work on cloud compute infrastructure.",
+        description: "Working on cloud compute infrastructure.",
         logo: { src: databricksLogo },
       },
     ],
